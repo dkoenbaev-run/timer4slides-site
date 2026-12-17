@@ -22,15 +22,18 @@
     <form class="bye-form" id="bye-form" novalidate>
       <fieldset class="reasons">
         <legend class="sr-only">What went wrong?</legend>
-        <label class="reason"><input type="radio" name="reason" value="The timer didn't show up or covered my slide"><span>The timer didn't show up or covered my slide</span></label>
+        <label class="reason"><input type="radio" name="reason" value="The timer didn't show up"><span>The timer didn't show up</span></label>
+        <label class="reason"><input type="radio" name="reason" value="It didn't show in Slideshow or Presenter view"><span>It didn't show in Slideshow or Presenter view</span></label>
+        <label class="reason"><input type="radio" name="reason" value="The timer covered my slide"><span>The timer covered my slide</span></label>
         <label class="reason"><input type="radio" name="reason" value="A problem with the sound"><span>A problem with the sound</span></label>
-        <label class="reason"><input type="radio" name="reason" value="Setting the time is hard"><span>Setting the time is hard</span></label>
+        <label class="reason"><input type="radio" name="reason" value="Hard to set the time"><span>Hard to set the time</span></label>
         <label class="reason"><input type="radio" name="reason" value="A feature I need is missing"><span>A feature I need is missing</span></label>
         <label class="reason"><input type="radio" name="reason" value="Something else"><span>Something else</span></label>
       </fieldset>
 
       <label class="comment-label" for="comment">Details (optional)</label>
-      <textarea id="comment" name="comment" rows="4" maxlength="2000"></textarea>
+      <textarea id="comment" name="comment" rows="4" maxlength="2000" aria-describedby="comment-hint"></textarea>
+      <p class="comment-hint" id="comment-hint">Anonymous. Please don't include personal info or slide links.</p>
 
       <button class="btn" type="submit" id="send" disabled>Send</button>
       <p class="form-error" id="form-error" role="alert" hidden>Couldn't send your answer. Please check your connection and try again.</p>
@@ -46,7 +49,7 @@
     </p>
   </main>
   <footer class="credits">
-    <p>Not affiliated with Google. <a href="../privacy/">Privacy policy</a></p>
+    <p>Google Slides is a trademark of Google LLC. This extension is not affiliated with Google LLC. <a href="../privacy/">Privacy policy</a></p>
   </footer>
   <script src="../form.js"></script>
 </body>
