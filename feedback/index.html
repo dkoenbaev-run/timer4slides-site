@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What should we fix? – Timer for Google Slides</title>
+  <meta name="description" content="Tell us what to fix in Timer for Google Slides.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="128x128" href="../img/icon-128.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<!-- Opened from the rating request in the extension after a 1-3 star click.
+     Query: ?v=<extension version>&lang=<Chrome UI language>. English only.
+     The store review link is always offered too: we never hide the public review option (no review gating). -->
+<body data-page="feedback">
+  <main class="page bye">
+    <img class="logo" src="../img/icon-128.png" width="64" height="64" alt="">
+    <h1>What should we fix?</h1>
+    <p class="lead">Thanks for trying Timer for Google Slides. Tell us what went wrong and we'll work on it.</p>
+
+    <form class="bye-form" id="bye-form" novalidate>
+      <fieldset class="reasons">
+        <legend class="sr-only">What went wrong?</legend>
+        <label class="reason"><input type="radio" name="reason" value="The timer didn't show up or covered my slide"><span>The timer didn't show up or covered my slide</span></label>
+        <label class="reason"><input type="radio" name="reason" value="A problem with the sound"><span>A problem with the sound</span></label>
+        <label class="reason"><input type="radio" name="reason" value="Setting the time is hard"><span>Setting the time is hard</span></label>
+        <label class="reason"><input type="radio" name="reason" value="A feature I need is missing"><span>A feature I need is missing</span></label>
+        <label class="reason"><input type="radio" name="reason" value="Something else"><span>Something else</span></label>
+      </fieldset>
+
+      <label class="comment-label" for="comment">Details (optional)</label>
+      <textarea id="comment" name="comment" rows="4" maxlength="2000"></textarea>
+
+      <button class="btn" type="submit" id="send" disabled>Send</button>
+      <p class="form-error" id="form-error" role="alert" hidden>Couldn't send your answer. Please check your connection and try again.</p>
+    </form>
+
+    <div class="thanks" id="thanks" hidden tabindex="-1">
+      <h2>Thank you!</h2>
+      <p>We read every answer. Please don't include your name or email.</p>
+    </div>
+
+    <p class="bye-links" hidden>
+      <a data-store="reviews" href="#">You can also leave a review on Chrome Web Store</a>
+    </p>
+  </main>
+  <footer class="credits">
+    <p>Not affiliated with Google. <a href="../privacy/">Privacy policy</a></p>
+  </footer>
+  <script src="../form.js"></script>
+</body>
+</html>
