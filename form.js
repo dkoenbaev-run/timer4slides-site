@@ -11,7 +11,7 @@
   var FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSeJr49PkRfJQpUhT1MliE7yK0II-XFC3qIDtz2yFUnw3GNuLw/formResponse";
   var FIELDS = { reason: "entry.1220915241", comment: "entry.629902154", meta: "entry.410207256" };
   // Chrome Web Store id; empty until the extension is published (store links stay hidden).
-  var STORE_EXTENSION_ID = "";
+  var STORE_EXTENSION_ID = "dfobiglianekcobaamkfponfemgjkfgo";
 
   var params = new URLSearchParams(window.location.search);
   var version = (params.get("v") || "").slice(0, 20);

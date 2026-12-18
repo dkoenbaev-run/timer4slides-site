@@ -11,7 +11,7 @@
 
   // Published Chrome Web Store id; "?id=" (sent by the extension after install) takes priority.
   // Empty until the extension is published: without "?id=" the page then doesn't ask any extension.
-  var STORE_EXTENSION_ID = "";
+  var STORE_EXTENSION_ID = "dfobiglianekcobaamkfponfemgjkfgo";
   var POLL_INTERVAL_MS = 1500;
 
   var params = new URLSearchParams(window.location.search);
